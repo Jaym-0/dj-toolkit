@@ -21,6 +21,7 @@
   gap: 12px 32px;
   height: var(--bar-h);
   background: var(--ground);
+  touch-action: pan-x;
 }
 
 .brand {
@@ -112,6 +113,7 @@
   max-height: calc(100dvh - var(--bar-h));
   padding: 4px var(--gutter) 0;
   overflow-y: auto;
+  overscroll-behavior: contain;
   border-bottom: 1px solid var(--line);
   border-radius: 0 0 22px 22px;
   background: var(--ground);
@@ -204,6 +206,7 @@
 
 /* The page behind the menu is dimmed and softened. */
 .menu-scrim {
+  touch-action: none;
   position: fixed;
   inset: var(--bar-h) 0 0;
   z-index: 1;

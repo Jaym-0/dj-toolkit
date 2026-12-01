@@ -18,8 +18,8 @@ const systems = release ? "Windows and macOS" : "Windows";
 const sections = [
   { href: "#lock", name: "How it works" },
   { href: "#install", name: "Install" },
-  { href: "#requests", name: "Requests" },
   { href: "#build", name: "Contribute" },
+  { href: "#requests", name: "Requests" },
 ];
 ---
 
@@ -384,5 +384,14 @@ check.bat</code></pre>
       if (isOpen() && to && !bar.contains(to)) setOpen(false);
     });
     wide.addEventListener("change", () => wide.matches && setOpen(false));
+
+    // A sideways swipe on the bar has nothing to scroll, so it must not nudge the page up or down either.
+    bar.addEventListener(
+      "wheel",
+      (e) => {
+        if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) e.preventDefault();
+      },
+      { passive: false },
+    );
   </script>
 </Base>
