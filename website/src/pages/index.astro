@@ -16,11 +16,10 @@ const systems = release ? "Windows and macOS" : "Windows";
 
 // The navbar and the phone menu share one list, in the order the sections appear on the page.
 const sections = [
-  { href: "#features", name: "Features" },
   { href: "#lock", name: "How it works" },
   { href: "#install", name: "Install" },
-  { href: "#build", name: "Contribute" },
   { href: "#requests", name: "Requests" },
+  { href: "#build", name: "Contribute" },
 ];
 ---
 
@@ -57,7 +56,7 @@ const sections = [
         }
       </nav>
       <div class="menu-card">
-        <p class="menu-label">Appearance</p>
+        <p class="menu-label">Appearance and source</p>
         <LookSwitch label="Look of this page, in the menu" wide />
         <a class="button menu-github" href={links.repo}>View on GitHub</a>
       </div>
@@ -95,28 +94,6 @@ const sections = [
         alt="DJ Toolkit's Acapella prep page: a vocal waveform with four numbered beat markers at the chorus and the tempo locked at 124.00 BPM."
       />
     </div>
-
-    <section class="wrap section features-section" data-reveal aria-labelledby="features">
-      <h2 id="features" tabindex="-1">Four pages, one job each.</h2>
-      <ul class="features-list">
-        <li>
-          <h3><a href="#lock">Acapella prep</a></h3>
-          <p>Lock the beat grid on four beats, mark where the vocal comes in, and export it with a count-in.</p>
-        </li>
-        <li>
-          <h3><a href="#spotify">Spotify sync</a></h3>
-          <p>Each music folder becomes a Spotify playlist. You see every change before anything changes.</p>
-        </li>
-        <li>
-          <h3><a href="#tutorials">Tutorials</a></h3>
-          <p>Short, opinionated prep guides you can question, anonymously.</p>
-        </li>
-        <li>
-          <h3><a href="#requests">Requests</a></h3>
-          <p>Vote on what gets built next, suggest a feature or report a bug, right from the app.</p>
-        </li>
-      </ul>
-    </section>
 
     <section class="band" aria-labelledby="lock">
       <div class="wrap split" data-reveal>

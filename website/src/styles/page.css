@@ -8,7 +8,7 @@
 .bar-outer {
   position: sticky;
   top: 0;
-  z-index: 20;
+  z-index: 19; /* below the skip link (20), which must show over the bar */
   background: var(--ground);
 }
 
@@ -351,40 +351,6 @@ html:not(.js) .menu {
   from {
     opacity: 0.55;
     transform: translateY(32px);
-  }
-}
-
-/* ------------------------------------------------------------- features */
-.features-list {
-  margin-top: 32px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 32px;
-  padding: 0;
-  list-style: none;
-}
-
-.features-list h3 {
-  margin-bottom: 8px;
-}
-
-.features-list h3 a {
-  text-decoration: none;
-}
-
-.features-list h3 a:hover {
-  text-decoration: underline;
-}
-
-@media (min-width: 640px) {
-  .features-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 901px) {
-  .features-list {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
