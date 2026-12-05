@@ -16,6 +16,7 @@ const systems = release ? "Windows and macOS" : "Windows";
 
 // The navbar and the phone menu share one list, in the order the sections appear on the page.
 const sections = [
+  { href: "#features", name: "Features" },
   { href: "#lock", name: "How it works" },
   { href: "#install", name: "Install" },
   { href: "#build", name: "Contribute" },
@@ -94,6 +95,30 @@ const sections = [
         alt="DJ Toolkit's Acapella prep page: a vocal waveform with four numbered beat markers at the chorus and the tempo locked at 124.00 BPM."
       />
     </div>
+
+    <section class="band features-band" aria-labelledby="features">
+      <div class="wrap" data-reveal>
+        <h2 id="features" tabindex="-1">Four pages, one job each.</h2>
+        <ul class="features-list">
+          <li>
+            <h3><a href="#lock">Acapella prep</a></h3>
+            <p>Lock the beat grid on four beats, mark where the vocal comes in, and export it with a count-in.</p>
+          </li>
+          <li>
+            <h3><a href="#spotify">Spotify sync</a></h3>
+            <p>Each music folder becomes a Spotify playlist. You see every change before anything changes.</p>
+          </li>
+          <li>
+            <h3><a href="#tutorials">Tutorials</a></h3>
+            <p>Short, opinionated prep guides you can question, anonymously.</p>
+          </li>
+          <li>
+            <h3><a href="#requests">Requests</a></h3>
+            <p>Vote on what gets built next, suggest a feature or report a bug, right from the app.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
 
     <section class="band" aria-labelledby="lock">
       <div class="wrap split" data-reveal>
@@ -384,14 +409,5 @@ check.bat</code></pre>
       if (isOpen() && to && !bar.contains(to)) setOpen(false);
     });
     wide.addEventListener("change", () => wide.matches && setOpen(false));
-
-    // A sideways swipe on the bar has nothing to scroll, so it must not nudge the page up or down either.
-    bar.addEventListener(
-      "wheel",
-      (e) => {
-        if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) e.preventDefault();
-      },
-      { passive: false },
-    );
   </script>
 </Base>

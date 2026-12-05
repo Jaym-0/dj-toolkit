@@ -108,43 +108,6 @@ html {
   scroll-padding-top: calc(var(--bar-h) + 48px);
 }
 
-/* The scrollbar uses the page's own tokens, so it follows Booth and Daylight.
-   Chrome, Edge and Safari get a rounded thumb; Firefox gets a thin bar in the same colours. */
-@supports not selector(::-webkit-scrollbar) {
-  html {
-    scrollbar-color: var(--line-strong) var(--ground);
-    scrollbar-width: thin;
-  }
-}
-
-::-webkit-scrollbar {
-  width: 14px;
-  height: 14px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--ground);
-}
-
-::-webkit-scrollbar-thumb {
-  min-height: 48px;
-  border: 4px solid var(--ground);
-  border-radius: 999px;
-  background: var(--line-strong);
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--muted);
-}
-
-::-webkit-scrollbar-thumb:active {
-  background: var(--ink);
-}
-
-::-webkit-scrollbar-corner {
-  background: var(--ground);
-}
-
 body {
   margin: 0;
   background: var(--ground);
